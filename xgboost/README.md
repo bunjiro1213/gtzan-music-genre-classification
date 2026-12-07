@@ -38,13 +38,11 @@ cnn/                    Bunjiro's CNN notebook(s) and results
 https://colab.research.google.com/github/OWNER/REPO/blob/main/xgboost/GTZAN_XGBoost_Baseline.ipynb
 ```
 
-**Run it.** Section 1 clones this repo into the Colab runtime so the notebook can read `split_manifest.csv`.
-* Set `GITHUB_REPO` in section 1.
-* If the repo is private, create a GitHub **fine-grained token** with read-only access to this repo only, and add it in Colab's **Secrets** panel (🔑) as `GITHUB_TOKEN`. Never paste a token into a cell.
+**Run it.** Upload `split_manifest.csv` from the repo root with Colab's Files panel (folder icon on the left), then run top to bottom. If no manifest is uploaded, the notebook creates one in `results/`; push that to the repo root so both models use the same split.
 
 **Save the notebook back.** Use **File → Save a copy in GitHub**, with the same repo, branch and path, and a commit message. Note that **Ctrl+S only saves to Google Drive, not GitHub**.
 
-**Commit the results.** Colab saves outputs to Google Drive (`MyDrive/DS340_GTZAN/...`). Copy the small result files into `xgboost/results/` or `cnn/results/` and commit them from a laptop clone.
+**Commit the results.** Outputs are written to `results/` in the Colab runtime, which is wiped when the runtime resets. Download them from the Files panel, then commit them to `xgboost/results/` or `cnn/results/`.
 
 Rules that keep this from going wrong:
 * **One owner per notebook.** "Save a copy in GitHub" overwrites; it doesn't merge. Aidan edits `xgboost/`, Bunjiro edits `cnn/`.
@@ -60,7 +58,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-The notebook detects that it's not in Colab. It finds the repo root itself and writes outputs to `xgboost/results/`. Your numbers can differ slightly from the Colab run. Report numbers for the paper from a single environment.
+Jupyter runs the notebook from its own folder (`xgboost/`), so it reads `split_manifest.csv` from the repo root and writes outputs to `xgboost/results/`. Your numbers can differ slightly from the Colab run. Report numbers for the paper from a single environment.
 
 ## What to commit / not commit
 
