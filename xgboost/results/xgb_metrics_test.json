@@ -1,0 +1,160 @@
+{
+  "split": "test",
+  "n": 200,
+  "accuracy": 0.685,
+  "macro_precision": 0.6852232392575642,
+  "macro_recall": 0.6849999999999999,
+  "macro_f1": 0.6803918988428312,
+  "per_class": {
+    "blues": {
+      "precision": 0.5789473684210527,
+      "recall": 0.55,
+      "f1-score": 0.5641025641025641,
+      "support": 20.0
+    },
+    "classical": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 20.0
+    },
+    "country": {
+      "precision": 0.5652173913043478,
+      "recall": 0.65,
+      "f1-score": 0.6046511627906976,
+      "support": 20.0
+    },
+    "disco": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.5714285714285714,
+      "support": 20.0
+    },
+    "hiphop": {
+      "precision": 0.5217391304347826,
+      "recall": 0.6,
+      "f1-score": 0.5581395348837209,
+      "support": 20.0
+    },
+    "jazz": {
+      "precision": 0.76,
+      "recall": 0.95,
+      "f1-score": 0.8444444444444444,
+      "support": 20.0
+    },
+    "metal": {
+      "precision": 0.9444444444444444,
+      "recall": 0.85,
+      "f1-score": 0.8947368421052632,
+      "support": 20.0
+    },
+    "pop": {
+      "precision": 0.85,
+      "recall": 0.85,
+      "f1-score": 0.85,
+      "support": 20.0
+    },
+    "reggae": {
+      "precision": 0.5652173913043478,
+      "recall": 0.65,
+      "f1-score": 0.6046511627906976,
+      "support": 20.0
+    },
+    "rock": {
+      "precision": 0.5,
+      "recall": 0.35,
+      "f1-score": 0.4117647058823529,
+      "support": 20.0
+    }
+  },
+  "trained_on": "train split only",
+  "xgb_params": {
+    "objective": "multi:softprob",
+    "n_estimators": 400,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 1,
+    "reg_lambda": 1.0,
+    "tree_method": "hist",
+    "eval_metric": "mlogloss",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "feature_columns": [
+    "chroma_stft_mean",
+    "chroma_stft_var",
+    "rms_mean",
+    "rms_var",
+    "spectral_centroid_mean",
+    "spectral_centroid_var",
+    "spectral_bandwidth_mean",
+    "spectral_bandwidth_var",
+    "rolloff_mean",
+    "rolloff_var",
+    "zero_crossing_rate_mean",
+    "zero_crossing_rate_var",
+    "harmony_mean",
+    "harmony_var",
+    "perceptr_mean",
+    "perceptr_var",
+    "tempo",
+    "mfcc1_mean",
+    "mfcc1_var",
+    "mfcc2_mean",
+    "mfcc2_var",
+    "mfcc3_mean",
+    "mfcc3_var",
+    "mfcc4_mean",
+    "mfcc4_var",
+    "mfcc5_mean",
+    "mfcc5_var",
+    "mfcc6_mean",
+    "mfcc6_var",
+    "mfcc7_mean",
+    "mfcc7_var",
+    "mfcc8_mean",
+    "mfcc8_var",
+    "mfcc9_mean",
+    "mfcc9_var",
+    "mfcc10_mean",
+    "mfcc10_var",
+    "mfcc11_mean",
+    "mfcc11_var",
+    "mfcc12_mean",
+    "mfcc12_var",
+    "mfcc13_mean",
+    "mfcc13_var",
+    "mfcc14_mean",
+    "mfcc14_var",
+    "mfcc15_mean",
+    "mfcc15_var",
+    "mfcc16_mean",
+    "mfcc16_var",
+    "mfcc17_mean",
+    "mfcc17_var",
+    "mfcc18_mean",
+    "mfcc18_var",
+    "mfcc19_mean",
+    "mfcc19_var",
+    "mfcc20_mean",
+    "mfcc20_var"
+  ],
+  "classes": [
+    "blues",
+    "classical",
+    "country",
+    "disco",
+    "hiphop",
+    "jazz",
+    "metal",
+    "pop",
+    "reggae",
+    "rock"
+  ],
+  "versions": {
+    "xgboost": "3.4.1",
+    "sklearn": "1.6.1"
+  }
+}

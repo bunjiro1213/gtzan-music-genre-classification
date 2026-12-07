@@ -1,0 +1,5 @@
+setup,evaluated per,n,accuracy
+A: author's protocol (random window split),window,2997,0.9025692359025692
+"B: 3-sec features, our song-level split",window,1599,0.7592245153220762
+"B: same, windows averaged per song",song,160,0.825
+"Our baseline: 30-sec features, song-level split",song,160,0.775
