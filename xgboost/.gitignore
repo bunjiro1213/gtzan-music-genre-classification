@@ -1,0 +1,22 @@
+# Dataset: downloaded with kagglehub, never committed
+data/
+*.wav
+*.au
+*.mp3
+
+# Credentials: never commit
+kaggle.json
+.kaggle/
+.env
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

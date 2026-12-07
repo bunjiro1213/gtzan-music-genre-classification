@@ -1,0 +1,12 @@
+# Versions pinned to the Colab runtime the XGBoost baseline was first run on (2026-11-18).
+# Colab already has these; this file is for running locally (pip install -r requirements.txt).
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+xgboost==3.4.1
+kagglehub
+matplotlib
+seaborn
+soundfile
+jupyter
+# CNN dependencies (torch, torchaudio/librosa, ...) go below.
