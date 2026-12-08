@@ -1,15 +1,15 @@
 {
   "split": "val",
   "n": 160,
-  "accuracy": 0.775,
-  "macro_precision": 0.7709261133603239,
-  "macro_recall": 0.775,
-  "macro_f1": 0.7688626913501774,
+  "accuracy": 0.76875,
+  "macro_precision": 0.761904761904762,
+  "macro_recall": 0.76875,
+  "macro_f1": 0.7613217364830268,
   "per_class": {
     "blues": {
-      "precision": 0.9230769230769231,
-      "recall": 0.75,
-      "f1-score": 0.8275862068965517,
+      "precision": 0.8666666666666667,
+      "recall": 0.8125,
+      "f1-score": 0.8387096774193549,
       "support": 16.0
     },
     "classical": {
@@ -19,27 +19,27 @@
       "support": 16.0
     },
     "country": {
-      "precision": 0.631578947368421,
-      "recall": 0.75,
-      "f1-score": 0.6857142857142857,
+      "precision": 0.6875,
+      "recall": 0.6875,
+      "f1-score": 0.6875,
       "support": 16.0
     },
     "disco": {
-      "precision": 0.6,
-      "recall": 0.5625,
-      "f1-score": 0.5806451612903226,
+      "precision": 0.5714285714285714,
+      "recall": 0.5,
+      "f1-score": 0.5333333333333333,
       "support": 16.0
     },
     "hiphop": {
-      "precision": 0.8,
-      "recall": 0.75,
-      "f1-score": 0.7741935483870968,
+      "precision": 0.7333333333333333,
+      "recall": 0.6875,
+      "f1-score": 0.7096774193548387,
       "support": 16.0
     },
     "jazz": {
-      "precision": 0.8421052631578947,
+      "precision": 0.8,
       "recall": 1.0,
-      "f1-score": 0.9142857142857143,
+      "f1-score": 0.8888888888888888,
       "support": 16.0
     },
     "metal": {
@@ -55,18 +55,19 @@
       "support": 16.0
     },
     "reggae": {
-      "precision": 0.75,
+      "precision": 0.7142857142857143,
       "recall": 0.9375,
-      "f1-score": 0.8333333333333334,
+      "f1-score": 0.8108108108108109,
       "support": 16.0
     },
     "rock": {
-      "precision": 0.4166666666666667,
-      "recall": 0.3125,
-      "f1-score": 0.35714285714285715,
+      "precision": 0.5,
+      "recall": 0.375,
+      "f1-score": 0.42857142857142855,
       "support": 16.0
     }
   },
+  "trained_on": "train split only",
   "xgb_params": {
     "objective": "multi:softprob",
     "n_estimators": 400,
