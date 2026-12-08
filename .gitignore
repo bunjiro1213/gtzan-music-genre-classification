@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Audio: the dataset is never committed
+*.mp3
+*.wav
+*.flac
+*.m4a
+# ...except the custom test songs, which the TA needs to run the custom-test pipeline (repo must be private)
+!custom_test/audio/*.mp3

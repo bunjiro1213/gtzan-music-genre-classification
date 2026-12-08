@@ -63,4 +63,4 @@ Jupyter runs the notebook from its own folder (`xgboost/`), so it reads `split_m
 ## What to commit / not commit
 
 * **Commit:** notebooks, `split_manifest.csv`, metrics JSON, prediction CSVs, confusion-matrix PNGs, small saved models.
-* **Don't commit:** the dataset or any audio, `kaggle.json`, tokens. `.gitignore` covers these.
+* **Don't commit:** the GTZAN dataset or its audio, `kaggle.json`, tokens. `.gitignore` covers these. The one exception is `custom_test/audio/`, the 30 songs the custom-test pipeline needs, which is why this repo must stay **private**.
