@@ -36,7 +36,7 @@ The notebook takes 30 seconds from the middle of each song at 22,050 Hz mono, th
   Before scoring, it recomputes the features of 10 GTZAN songs and checks them against the published CSV.
   Every feature matches except tempo, which librosa estimates identically on about 85% of songs.
   If the model file is missing, the notebook retrains it with the same settings, but scores can then differ slightly by platform.
-* **CNN:** uses the same mel-spectrogram windows as `GTZAN_CNN.ipynb` and loads `genre_cnn_v2.pt` from `cnn/` or the repo root.
+* **CNN:** uses the same mel-spectrogram windows as `GTZAN_CNN.ipynb` and loads Bunjiro's CNN v2 checkpoint `genre_cnn_v22.pt` from the repo root.
   If the checkpoint is missing, it skips the CNN.
 
 To run it, open `custom_test/GTZAN_Custom_Test.ipynb` from a clone of the repo and run top to bottom.
