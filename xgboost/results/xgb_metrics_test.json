@@ -1,15 +1,15 @@
 {
   "split": "test",
   "n": 200,
-  "accuracy": 0.705,
-  "macro_precision": 0.7147134480698554,
-  "macro_recall": 0.7050000000000001,
-  "macro_f1": 0.7041637577649499,
+  "accuracy": 0.685,
+  "macro_precision": 0.6852232392575642,
+  "macro_recall": 0.6849999999999999,
+  "macro_f1": 0.6803918988428312,
   "per_class": {
     "blues": {
-      "precision": 0.6666666666666666,
-      "recall": 0.6,
-      "f1-score": 0.631578947368421,
+      "precision": 0.5789473684210527,
+      "recall": 0.55,
+      "f1-score": 0.5641025641025641,
       "support": 20.0
     },
     "classical": {
@@ -19,9 +19,9 @@
       "support": 20.0
     },
     "country": {
-      "precision": 0.6363636363636364,
-      "recall": 0.7,
-      "f1-score": 0.6666666666666666,
+      "precision": 0.5652173913043478,
+      "recall": 0.65,
+      "f1-score": 0.6046511627906976,
       "support": 20.0
     },
     "disco": {
@@ -43,27 +43,27 @@
       "support": 20.0
     },
     "metal": {
-      "precision": 1.0,
-      "recall": 0.8,
-      "f1-score": 0.8888888888888888,
+      "precision": 0.9444444444444444,
+      "recall": 0.85,
+      "f1-score": 0.8947368421052632,
       "support": 20.0
     },
     "pop": {
-      "precision": 0.8947368421052632,
+      "precision": 0.85,
       "recall": 0.85,
-      "f1-score": 0.8717948717948718,
+      "f1-score": 0.85,
       "support": 20.0
     },
     "reggae": {
-      "precision": 0.5384615384615384,
-      "recall": 0.7,
-      "f1-score": 0.6086956521739131,
+      "precision": 0.5652173913043478,
+      "recall": 0.65,
+      "f1-score": 0.6046511627906976,
       "support": 20.0
     },
     "rock": {
-      "precision": 0.5625,
-      "recall": 0.45,
-      "f1-score": 0.5,
+      "precision": 0.5,
+      "recall": 0.35,
+      "f1-score": 0.4117647058823529,
       "support": 20.0
     }
   },
@@ -140,6 +140,18 @@
     "mfcc19_var",
     "mfcc20_mean",
     "mfcc20_var"
+  ],
+  "classes": [
+    "blues",
+    "classical",
+    "country",
+    "disco",
+    "hiphop",
+    "jazz",
+    "metal",
+    "pop",
+    "reggae",
+    "rock"
   ],
   "versions": {
     "xgboost": "3.4.1",

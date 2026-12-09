@@ -27,6 +27,18 @@ custom_test/
   results/                  predictions and summary written by the notebook
 ```
 
+## Which XGBoost run the paper reports
+
+The XGBoost baseline was run twice with identical settings and library versions, and the platforms gave slightly different models:
+
+| Run | Test accuracy | Where it is used |
+|---|---|---|
+| Colab (commit `337b01c`) | 68.5% (val 77.5%) | **The paper.** `xgboost/results/` metrics, predictions, confusion matrices and `sanity_check_vs_author.csv`, and `Model_Comparison.ipynb` |
+| Local rerun (commit `36218ff`) | 70.5% (val 76.9%) | `xgboost/results/xgb_model.json`, and so the XGBoost scores in `custom_test/results/`; also the outputs saved in `GTZAN_XGBoost_Baseline.ipynb` |
+
+The Colab run did not save its model file, so the custom-set evaluation uses the local rerun's model.
+The paper notes this.
+
 ## Custom test set (`custom_test/`)
 
 GTZAN was collected around 2000–2001, so these 30 songs (mostly 2003–2024) can't overlap it.
