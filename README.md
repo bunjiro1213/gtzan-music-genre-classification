@@ -30,4 +30,4 @@ These notebooks download [GTZAN from Kaggle](https://www.kaggle.com/datasets/and
 
 ### **AI Usage**
 
-We used generative AI tools throughout this project to assist with code generation, debugging, documentation, and report writing. All code was reviewed and tested, and the reported results were obtained from our own experiments.
+Throughout this project, we used generative AI tools such as ChatGPT to help understand machine learning concepts, develop and debug code, troubleshoot errors, and create visualizations. We also used AI to help organize, draft, and revise parts of our paper. We reviewed the generated code, conducted the experiments ourselves, and verified the results reported in this paper.
