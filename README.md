@@ -27,3 +27,7 @@ These notebooks download [GTZAN from Kaggle](https://www.kaggle.com/datasets/and
 1. Open [`GTZAN_CNN.ipynb`](GTZAN_CNN.ipynb) in Colab and select a GPU runtime.
 2. Run the cells in order. At the upload prompt, select the repository's `split_manifest.csv`.
 3. The notebook trains both CNN versions, evaluates CNN v2, and writes `genre_cnn_v2.pt` and `cnn_v2_test_predictions.csv` to the Colab session. Two optional cells save copies to Google Drive. To run without mounting Drive, skip the cell containing `drive.mount(...)` and the later cell that saves predictions to `/content/drive/MyDrive/`.
+
+### **AI Usage**
+
+We used generative AI tools throughout this project to assist with code generation, debugging, documentation, and report writing. All code was reviewed and tested, and the reported results were obtained from our own experiments.
